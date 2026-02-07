@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container {
+    background: white;
+    padding: 32px;
+    border-radius: 22px;
+    text-align: center;
+    max-width: 420px;
+    width: 90%;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    z-index: 2;
+}
+
+h1 {
+    color: #ff4d6d;
+    margin-bottom: 18px;
+}
+
+.message {
+    font-size: 17px;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+h2 {
+    color: #ff758f;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.yes {
+    background: #ff4d6d;
+    color: white;
+}
+
+.yes:hover {
+    background: #ff2e63;
+}
+
+.no {
+    background: #ddd;
+}
+
+#surprise {
+    margin-top: 22px;
+    font-size: 18px;
+    color: #ff4d6d;
+    font-weight: 600;
+}
+
+/* Floating Hearts */
+.hearts::before,
+.hearts::after {
+    content: "❤️ 💕 💖 💘 💝";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    animation: float 12s linear infinite;
+    opacity: 0.4;
+}
+
+.hearts::after {
+    animation-duration: 18s;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(100%);
+    }
+    to {
+        transform: translateY(-100%);
+    }
+}
